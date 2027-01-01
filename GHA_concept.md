@@ -38,6 +38,38 @@ echo "this is line 2nd"
 
 <img width="1162" height="615" alt="image" src="https://github.com/user-attachments/assets/2e11276b-c2bf-4d7a-a333-de906a3866e9" />  
 
+**IN GHA jobs runs parallel by default if want to run sequenctial use "need"**
+
+<img width="1094" height="668" alt="image" src="https://github.com/user-attachments/assets/21490cbe-bf94-46c0-868e-5d9fb4f9634f" />  
+
+<img width="1206" height="746" alt="image" src="https://github.com/user-attachments/assets/fee53bf1-52fd-4ab4-934a-d0885ded6dcc" />  
+
+**reusable workflow**   
+
+<img width="955" height="479" alt="image" src="https://github.com/user-attachments/assets/e5146358-9186-482e-816e-983f9babea18" />  
+
+<img width="1204" height="387" alt="image" src="https://github.com/user-attachments/assets/753229b3-9b11-4cd6-bd8b-c6453e6d8cc7" />  
+
+**EKS cluster cration  eksctl must install**  
+
+<img width="460" height="322" alt="image" src="https://github.com/user-attachments/assets/03ba2f53-9273-4abe-bf2c-dc4fd3da351a" />  
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
 
 
 
